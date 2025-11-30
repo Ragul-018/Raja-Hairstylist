@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Raja Hairstylist | Premium Grooming</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              gold: {
+                50: '#fbf7e6',
+                100: '#f5ebc3',
+                200: '#edd991',
+                300: '#e4c356',
+                400: '#dcad2e',
+                500: '#cf921b', // Primary Gold
+                600: '#b07213',
+                700: '#8d5412',
+                800: '#734215',
+                900: '#613816',
+              },
+              dark: {
+                900: '#0a0a0a',
+                800: '#121212',
+                700: '#1a1a1a',
+              }
+            },
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              serif: ['Playfair Display', 'serif'],
+            },
+            animation: {
+              "meteor-effect": "meteor 5s linear infinite",
+              "border-beam": "border-beam calc(var(--duration)*1s) infinite linear",
+              marquee: "marquee var(--duration) linear infinite",
+              "marquee-vertical": "marquee-vertical var(--duration) linear infinite",
+              shimmer: "shimmer 2s linear infinite",
+            },
+            keyframes: {
+              meteor: {
+                "0%": { transform: "rotate(215deg) translateX(0)", opacity: "1" },
+                "70%": { opacity: "1" },
+                "100%": {
+                  transform: "rotate(215deg) translateX(-500px)",
+                  opacity: "0",
+                },
+              },
+              "border-beam": {
+                "100%": {
+                  "offset-distance": "100%",
+                },
+              },
+              marquee: {
+                from: { transform: "translateX(0)" },
+                to: { transform: "translateX(calc(-100% - var(--gap)))" },
+              },
+              "marquee-vertical": {
+                from: { transform: "translateY(0)" },
+                to: { transform: "translateY(calc(-100% - var(--gap)))" },
+              },
+              shimmer: {
+                from: {
+                  backgroundPosition: "0 0",
+                },
+                to: {
+                  backgroundPosition: "-200% 0",
+                },
+              },
+            },
+          },
+        },
+      }
+    </script>
+    <style>
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 5rem; /* Ensures sections aren't hidden behind fixed header */
+      }
+      body {
+        background-color: #050505;
+        color: #ffffff;
+      }
+      /* Hide scrollbar for Chrome, Safari and Opera */
+      .no-scrollbar::-webkit-scrollbar {
+          display: none;
+      }
+      /* Hide scrollbar for IE, Edge and Firefox */
+      .no-scrollbar {
+          -ms-overflow-style: none;  /* IE and Edge */
+          scrollbar-width: none;  /* Firefox */
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0",
+    "framer-motion": "https://aistudiocdn.com/framer-motion@^12.23.24",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
